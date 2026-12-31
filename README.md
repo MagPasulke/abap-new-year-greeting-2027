@@ -11,7 +11,7 @@
 2. Activate the HTTP service `ZNEW_YEAR_GREETING` in transaction `UCON_HTTP_SERVICES`
 3. Go to `https://<host>:<port>/sap/bc/http/sap/znew_year_greeting`
 
-Only tested on an SAP S/4HANA 2025 trial system.
+Only tested on the ABAP Cloud Developer Trial 2025 (ABAP Platform 2025).
 
 ## Run locally
 
