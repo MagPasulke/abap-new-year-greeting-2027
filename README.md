@@ -1,5 +1,7 @@
 # New Year's Greeting 2027
 
+![The swarm turns into ABAP code](media/preview.jpg)
+
 **ABAP:** computes the flight of the swarm, the camera, the timing and the notes of the music  
 **Browser / graphics card:** draws the lights, sky and water, and plays the sound
 
