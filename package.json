@@ -1,0 +1,22 @@
+{
+  "name": "abap-new-year-greeting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "/n2027 - a New Year film computed by a single ABAP class",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "abap_transpile && node local/start.mjs",
+    "lint": "abaplint abaplint.jsonc",
+    "unit": "abap_transpile && node output/index.mjs",
+    "service": "node --test \"test/*.test.mjs\"",
+    "test": "npm run lint && npm run unit && npm run service"
+  },
+  "devDependencies": {
+    "@abaplint/cli": "^2.120.127",
+    "@abaplint/runtime": "^2.14.41",
+    "@abaplint/transpiler-cli": "^2.14.42"
+  }
+}
